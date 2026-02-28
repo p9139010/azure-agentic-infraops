@@ -1,7 +1,7 @@
 ---
 name: azure-diagrams
 description: "Generates professional Azure architecture diagrams and data-visualization charts (WAF pillar scores, cost distribution, cost projection). Produces Python `diagrams` + matplotlib artifacts (`.py` + `.png`) for Step 2 WAF charts, Step 3 design visuals, and Step 7 as-built documentation."
-compatibility: Requires graphviz system package and Python diagrams library; works with Claude Code, GitHub Copilot, VS Code, and any Agent Skills compatible tool.
+compatibility: Requires graphviz system package and Python diagrams library; works with Claude Code, Jules, VS Code, and any Agent Skills compatible tool.
 license: MIT
 metadata:
   author: cmb211087

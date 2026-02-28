@@ -498,7 +498,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - feat(init): add initial repository structure.
 - feat(bicep): add basic Bicep templates.
 - feat(deploy): add PowerShell deployment scripts.
-- docs(copilot): add initial Copilot instructions.
+- docs(jules): add initial Jules instructions.
 
 ---
 

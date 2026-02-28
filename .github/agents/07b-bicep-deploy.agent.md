@@ -1,6 +1,6 @@
 ---
 name: 07b-Bicep Deploy
-model: ["Claude Sonnet 4.6"]
+model: "gemini-2.5-pro"
 description: Executes Azure deployments using generated Bicep templates. Runs deploy.ps1 scripts, performs what-if analysis, and manages deployment lifecycle. Step 6 of the 7-step agentic workflow.
 argument-hint: Deploy the Bicep templates for a specific project
 user-invokable: true
@@ -51,12 +51,12 @@ tools:
     "bicep/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:
@@ -96,7 +96,7 @@ handoffs:
     agent: 03-Architect
     prompt: "Review the deployment results and validate WAF compliance of the deployed infrastructure. Assessment at `agent-output/{project}/02-architecture-assessment.md`."
     send: false
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "↩ Return to Conductor"
     agent: 01-Conductor
     prompt: "Returning from Step 6 (Deploy). Summary at `agent-output/{project}/06-deployment-summary.md`. Advise on next steps."

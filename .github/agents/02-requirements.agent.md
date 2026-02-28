@@ -1,6 +1,6 @@
 ---
 name: 02-Requirements
-model: ["Claude Opus 4.6"]
+model: "gemini-2.5-pro"
 description: Researches and captures Azure infrastructure project requirements
 argument-hint: Describe the Azure workload or project you want to gather requirements for
 target: vscode
@@ -51,12 +51,12 @@ tools:
     "azure-mcp/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:
@@ -80,7 +80,7 @@ handoffs:
     agent: 03-Architect
     prompt: "Review the requirements in `agent-output/{project}/01-requirements.md` and create a comprehensive WAF assessment with cost estimates. Save to `agent-output/{project}/02-architecture-assessment.md`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Open in Editor"
     agent: agent
     prompt: "#createFile the requirements plan as is into an untitled file (`untitled:plan-${camelCaseName}.prompt.md` without frontmatter) for further refinement."

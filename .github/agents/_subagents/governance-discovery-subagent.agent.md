@@ -1,7 +1,7 @@
 ---
 name: governance-discovery-subagent
 description: Azure governance discovery subagent. Queries Azure Policy assignments via REST API (including management group-inherited policies), classifies policy effects, and returns structured governance constraints. Isolates heavy REST API work from the parent IaC plan agents (Bicep and Terraform) context.
-model: "Claude Sonnet 4.6 (copilot)"
+model: "gemini-2.5-pro"
 user-invokable: false
 disable-model-invocation: false
 agents: []

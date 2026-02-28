@@ -161,7 +161,7 @@ Always run `npm run lint:md` and relevant validations before committing.
     _subagents/        # Subagent definitions (non-user-invokable)
   skills/              # Reusable domain knowledge (SKILL.md per skill)
   instructions/        # File-type rules with glob-based auto-application
-  copilot-instructions.md  # VS Code Copilot-specific orchestration instructions
+  jules-instructions.md  # VS Code Jules-specific orchestration instructions
 agent-output/          # All agent-generated artifacts organized by project
   {project}/           # Per-project: 01-requirements.md through 07-*.md
 infra/

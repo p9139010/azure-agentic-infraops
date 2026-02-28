@@ -114,7 +114,7 @@ jobs:
                 title: '📋 Docs Freshness Check — Issues Found',
                 body,
                 labels: ['docs-freshness', 'automation', 'documentation'],
-                assignees: ['copilot']
+                assignees: ['jules']
               });
               console.log('Created new freshness issue');
             }

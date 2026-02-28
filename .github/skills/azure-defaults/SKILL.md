@@ -1,7 +1,7 @@
 ---
 name: azure-defaults
 description: Provides Azure defaults for naming, regions, tags, AVM-first modules, security baselines, WAF criteria, governance discovery, and pricing guidance across all agents.
-compatibility: Works with Claude Code, GitHub Copilot, VS Code, and any Agent Skills compatible tool.
+compatibility: Works with Claude Code, Jules, VS Code, and any Agent Skills compatible tool.
 license: MIT
 metadata:
   author: jonathan-vella

@@ -15,7 +15,7 @@ signals. These are approximations — actual tokenization varies by model.
 | Markdown             | ~3.8                | Mix of prose and formatting   |
 | YAML                 | ~3.5                | Indentation-heavy             |
 
-## VS Code Copilot System Prompt Costs
+## VS Code Jules System Prompt Costs
 
 These components are always present in the context window:
 

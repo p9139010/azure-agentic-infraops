@@ -1,6 +1,6 @@
 ---
 name: make-skill-template
-description: Scaffolds new GitHub Copilot Agent Skills from prompts or templates, generating SKILL.md frontmatter, folder structure, and optional bundled resources.
+description: Scaffolds new Jules Agent Skills from prompts or templates, generating SKILL.md frontmatter, folder structure, and optional bundled resources.
 ---
 
 # Make Skill Template
@@ -12,7 +12,7 @@ specification.
 ## When to Use This Skill
 
 - User asks to "create a skill", "make a new skill", or "scaffold a skill"
-- User wants to add a specialized capability to their GitHub Copilot setup
+- User wants to add a specialized capability to their Jules setup
 - User needs help structuring a skill with bundled resources
 - User wants to duplicate this template as a starting point
 
@@ -72,7 +72,7 @@ description: "Toolkit for testing local web applications using Playwright. Use w
 **Poor examples** — NEVER use these:
 
 ```yaml
-# ❌ YAML block scalar — breaks Copilot skill discovery
+# ❌ YAML block scalar — breaks Jules skill discovery
 description: >
   Toolkit for testing local web applications...
 
@@ -253,7 +253,7 @@ Overview of the integration.
 - [ ] Code examples are project-relevant (Bicep, KQL, Azure CLI)
 - [ ] `## Learn More` section references `microsoft_docs_search()` where applicable
 - [ ] Added to `.github/skills/README.md` under the correct category
-- [ ] Added to `.github/copilot-instructions.md` skills table
+- [ ] Added to `.github/jules-instructions.md` skills table
 - [ ] Wired into consuming agents via mandatory read list
 
 ## References

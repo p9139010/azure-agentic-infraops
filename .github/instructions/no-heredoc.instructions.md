@@ -1,5 +1,5 @@
 ---
-description: "Prevents terminal heredoc file corruption in VS Code Copilot by enforcing use of file editing tools instead of shell redirections"
+description: "Prevents terminal heredoc file corruption in VS Code Jules by enforcing use of file editing tools instead of shell redirections"
 applyTo: "**"
 ---
 
@@ -7,7 +7,7 @@ applyTo: "**"
 
 > [!CAUTION]
 > Terminal heredoc/redirect operations (`cat <<EOF`, `echo "..." >`,
-> `printf >`, `tee <<EOF`) corrupt files in VS Code Copilot due to
+> `printf >`, `tee <<EOF`) corrupt files in VS Code Jules due to
 > tab-completion interference, escape failures, and exit-code 130
 > interruptions. This is a hard technical requirement.
 

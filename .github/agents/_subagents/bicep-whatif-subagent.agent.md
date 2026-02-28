@@ -1,7 +1,7 @@
 ---
 name: bicep-whatif-subagent
 description: Bicep deployment preview subagent. Runs az deployment group what-if to preview changes before deployment. Analyzes policy violations, resource changes, and cost impact. Returns structured summary for parent agent review.
-model: "Claude Sonnet 4.6 (copilot)"
+model: "gemini-2.5-pro"
 user-invokable: false
 disable-model-invocation: false
 agents: []

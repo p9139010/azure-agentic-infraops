@@ -1,5 +1,5 @@
 ---
-description: "Guidelines for creating high-quality custom instruction files for GitHub Copilot"
+description: "Guidelines for creating high-quality custom instruction files for Jules"
 applyTo: "**/*.instructions.md"
 ---
 

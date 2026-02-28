@@ -55,7 +55,7 @@
 .gitignore text eol=lf
 .editorconfig text eol=lf
 
-# Copilot instructions (file-type specific guidance)
+# Jules instructions (file-type specific guidance)
 .github/instructions/*.instructions.md linguist-documentation
 docs/**/*.md linguist-documentation
 

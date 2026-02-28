@@ -125,7 +125,7 @@ def build() -> Digraph:
     # Small footnote.
     g.node(
         "note",
-        label="Inspired by copilot-orchestra and Copilot-Atlas; adapted for Azure InfraOps",
+        label="Inspired by jules-orchestra and Jules-Atlas; adapted for Azure InfraOps",
         shape="plaintext",
         fontcolor="#9CA3AF",
         fontsize="9",

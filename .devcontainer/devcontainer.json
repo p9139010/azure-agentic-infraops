@@ -49,14 +49,14 @@
   "customizations": {
     "vscode": {
       "extensions": [
-        "GitHub.copilot-chat",
+        "GitHub.jules-chat",
         "ms-azuretools.vscode-azureresourcegroups",
         "ms-azuretools.vscode-bicep",
         "ms-vscode.powershell",
         "bierner.markdown-mermaid",
         "bierner.markdown-preview-github-styles",
         "davidanson.vscode-markdownlint",
-        "ms-vscode.copilot-mermaid-diagram",
+        "ms-vscode.jules-mermaid-diagram",
         "ms-vscode.azurecli",
         "ms-azuretools.vscode-azurecontainerapps",
         "ms-azuretools.vscode-azurestaticwebapps",

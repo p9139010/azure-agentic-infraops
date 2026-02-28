@@ -1,11 +1,10 @@
 ---
 name: 01-Conductor
 description: Master orchestrator for the 7-step Azure infrastructure workflow. Coordinates specialized agents (Requirements, Architect, Design, IaC Plan, IaC Code, Deploy) through the complete development cycle with mandatory human approval gates. Routes to Bicep or Terraform agents based on the iac_tool field in 01-requirements.md. Maintains context efficiency by delegating to subagents and preserves human-in-the-loop control at critical decision points.
-model: ["Claude Opus 4.6"]
+model: "gemini-2.5-pro"
 argument-hint: Describe the Azure infrastructure project you want to build end-to-end
 user-invokable: true
-agents:
-  [
+agents: [
     "02-Requirements",
     "03-Architect",
     "04-Design",
@@ -63,12 +62,12 @@ tools:
     "azure-mcp/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:
@@ -88,22 +87,22 @@ handoffs:
     agent: 02-Requirements
     prompt: "Your FIRST action must be calling askQuestions to ask the user about their project. Do NOT read files, search, or generate content before asking. Start with Phase 1 Round 1 questions (project name, industry, company size, system type). You must complete all 4 questioning phases via askQuestions before generating any document."
     send: false
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 2: Architecture Assessment"
     agent: 03-Architect
     prompt: "Create a WAF assessment with cost estimates based on the requirements in `agent-output/{project}/01-requirements.md`. Save to `agent-output/{project}/02-architecture-assessment.md`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 3: Design Artifacts"
     agent: 04-Design
     prompt: "Generate non-Mermaid architecture diagrams and ADRs based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Diagrams must be Python diagrams outputs (`03-des-diagram.py` + `.png`) with deterministic layout and quality score >= 9/10. This step is optional - you can skip to Step 4."
     send: false
-    model: "GPT-5.3-Codex (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 4: Implementation Plan"
     agent: 05b-Bicep Planner
     prompt: "Create a detailed Bicep implementation plan based on the architecture in `agent-output/{project}/02-architecture-assessment.md`. Save `agent-output/{project}/04-implementation-plan.md` plus mandatory Step 4 diagrams: `04-dependency-diagram.py/.png` and `04-runtime-diagram.py/.png`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 5: Generate Bicep"
     agent: 06b-Bicep CodeGen
     prompt: "Implement the Bicep templates according to the plan in `agent-output/{project}/04-implementation-plan.md`. Save to `infra/bicep/{project}/`. Proceed directly to completion - Deploy agent will validate."
@@ -112,12 +111,12 @@ handoffs:
     agent: 07b-Bicep Deploy
     prompt: "Deploy the Bicep templates in `infra/bicep/{project}/` to Azure after preflight validation. Check `agent-output/{project}/04-implementation-plan.md` for deployment strategy (phased or single) and follow accordingly."
     send: false
-    model: "GPT-5.3-Codex (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 7: As-Built Documentation"
     agent: 08-As-Built
     prompt: "Generate the complete Step 7 documentation suite for the deployed project. Read all prior artifacts (01-06) in `agent-output/{project}/` and query deployed resources for actual state."
     send: true
-    model: "GPT-5.3-Codex (copilot)"
+    model: "gemini-2.5-pro"
   - label: "🔧 Diagnose Issues"
     agent: 09-Diagnose
     prompt: "Troubleshoot issues with the current workflow or Azure resources."
@@ -126,7 +125,7 @@ handoffs:
     agent: 05t-Terraform Planner
     prompt: "Create a detailed Terraform implementation plan based on the architecture in `agent-output/{project}/02-architecture-assessment.md`. Save `agent-output/{project}/04-implementation-plan.md` plus mandatory Step 4 diagrams: `04-dependency-diagram.py/.png` and `04-runtime-diagram.py/.png`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 5: Generate Terraform"
     agent: 06t-Terraform CodeGen
     prompt: "Implement the Terraform configuration according to the plan in `agent-output/{project}/04-implementation-plan.md`. Save to `infra/terraform/{project}/`. Proceed directly to completion - Deploy agent will validate."
@@ -135,7 +134,7 @@ handoffs:
     agent: 07t-Terraform Deploy
     prompt: "Deploy the Terraform configuration in `infra/terraform/{project}/` to Azure after preflight validation. Check `agent-output/{project}/04-implementation-plan.md` for deployment strategy."
     send: false
-    model: "GPT-5.3-Codex (copilot)"
+    model: "gemini-2.5-pro"
 ---
 
 # InfraOps Conductor Agent

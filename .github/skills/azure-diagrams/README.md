@@ -99,9 +99,9 @@ Generate an entity relationship diagram for an order management system with:
 | Tool            | Status    |
 | --------------- | --------- |
 | Claude Code CLI | Supported |
-| GitHub Copilot  | Supported |
+| Jules  | Supported |
 | Cursor          | Supported |
-| VS Code Copilot | Supported |
+| VS Code Jules | Supported |
 
 Built on the [Agent Skills](https://agentskills.io) open standard.
 

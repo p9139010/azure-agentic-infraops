@@ -1,6 +1,6 @@
 # Skills
 
-This directory contains Agent Skills for GitHub Copilot. Skills are reusable,
+This directory contains Agent Skills for Jules. Skills are reusable,
 domain-specific knowledge modules that activate automatically based on prompt keywords.
 
 ## Available Skills

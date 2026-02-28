@@ -7,7 +7,7 @@ SKUs
 Terraform
 DevOps
 GitHub
-Copilot
+Jules
 RBAC
 AAD
 Entra

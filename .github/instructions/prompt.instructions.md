@@ -1,12 +1,12 @@
 ---
-description: 'Guidelines for creating high-quality prompt files for GitHub Copilot'
+description: 'Guidelines for creating high-quality prompt files for Jules'
 applyTo: '**/*.prompt.md'
 ---
 
-# Copilot Prompt Files Guidelines
+# Jules Prompt Files Guidelines
 
 Instructions for creating effective and maintainable prompt files that guide
-GitHub Copilot in delivering consistent, high-quality outcomes across any repository.
+Jules in delivering consistent, high-quality outcomes across any repository.
 
 ## Scope and Principles
 
@@ -59,7 +59,7 @@ Every prompt file should include YAML frontmatter with the following fields:
 - Use `${input:variableName[:placeholder]}` for required values
 - Explain when the user must supply them; provide defaults where possible
 - Call out contextual variables (`${selection}`, `${file}`, `${workspaceFolder}`)
-  only when essential, describing how Copilot should interpret them
+  only when essential, describing how Jules should interpret them
 - Document how to proceed when mandatory context is missing
   (e.g., "Request the file path and stop if undefined")
 
@@ -74,7 +74,7 @@ Every prompt file should include YAML frontmatter with the following fields:
 
 ## Instruction Tone and Style
 
-- Write in direct, imperative sentences targeted at Copilot ("Analyze", "Generate")
+- Write in direct, imperative sentences targeted at Jules ("Analyze", "Generate")
 - Keep sentences short and unambiguous
 - Follow Google Developer Documentation translation best practices
 - Avoid idioms, humor, or culturally specific references
@@ -115,9 +115,9 @@ Every prompt file should include YAML frontmatter with the following fields:
 ## Additional Resources
 
 - [Prompt Files Documentation][prompt-docs]
-- [Awesome Copilot Prompt Files][awesome-prompts]
+- [Awesome Jules Prompt Files][awesome-prompts]
 - [Tool Configuration][tool-config]
 
 [prompt-docs]: https://code.visualstudio.com/docs/copilot/customization/prompt-files#_prompt-file-format
-[awesome-prompts]: https://github.com/github/awesome-copilot/tree/main/prompts
+[awesome-prompts]: https://github.com/github/awesome-jules/tree/main/prompts
 [tool-config]: https://code.visualstudio.com/docs/copilot/chat/chat-agent-mode#_agent-mode-tools

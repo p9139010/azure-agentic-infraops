@@ -32,7 +32,7 @@
 
 ### Example: VNet Creation
 
-| Step                 | Manual     | With Copilot |
+| Step                 | Manual     | With Jules |
 | -------------------- | ---------- | ------------ |
 | Research docs        | 10 min     | -            |
 | Define IP ranges     | 5 min      | 2 min        |
@@ -60,7 +60,7 @@
 
 | Source                                                                                                                                                   | Finding                             | Sample Size   |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------- | ------------- |
-| [GitHub Copilot Study (2023)](https://github.blog/2023-06-27-the-economic-impact-of-the-ai-powered-developer-lifecycle-and-lessons-from-github-copilot/) | 55% faster task completion          | 95 developers |
+| [Jules Study (2023)](https://github.blog/2023-06-27-the-economic-impact-of-the-ai-powered-developer-lifecycle-and-lessons-from-github-copilot/) | 55% faster task completion          | 95 developers |
 | [Forrester TEI (2024)](https://github.com/resources/whitepapers/forrester)                                                                               | 88% reduction in repetitive tasks   | 15 interviews |
 | [Gartner AIOps (2024)](https://www.gartner.com/en/information-technology/insights/artificial-intelligence)                                               | 65-80% MTTR reduction               | 500+ IT teams |
 | [McKinsey (2024)](https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai)                                                       | 85-95% scaled deployment automation | 1,684 orgs    |

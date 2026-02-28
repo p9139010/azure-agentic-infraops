@@ -25,7 +25,7 @@ as-built, challenger, diagnose, and InfraOps Conductor.
 ### Agentic InfraOps
 
 The methodology of using coordinated AI agents and skills to transform requirements into deploy-ready
-Azure infrastructure. Combines GitHub Copilot with custom agents and reusable skills.
+Azure infrastructure. Combines Jules with custom agents and reusable skills.
 
 ### AVM (Azure Verified Modules)
 
@@ -73,9 +73,9 @@ Auto-invoked by the Conductor after Steps 1, 2, and 4.
 
 📁 **See**: [.github/agents/10-challenger.agent.md](../.github/agents/10-challenger.agent.md)
 
-### Copilot Chat
+### Jules Chat
 
-The conversational interface for GitHub Copilot in VS Code. Accessed via `Ctrl+Shift+I`. Supports
+The conversational interface for Jules in VS Code. Accessed via `Ctrl+Shift+I`. Supports
 custom agents via the agent picker dropdown (`Ctrl+Shift+A`).
 
 ### Conductor
@@ -166,13 +166,13 @@ troubleshooting and diagnostics (see S05 Troubleshooting scenario).
 ### MCP (Model Context Protocol)
 
 Protocol for extending AI assistants with external tools and data sources. The Azure Pricing MCP
-server provides real-time Azure pricing to Copilot.
+server provides real-time Azure pricing to Jules.
 
 📁 **See**: [mcp/azure-pricing-mcp/](../mcp/azure-pricing-mcp/)
 
 ### MTTR (Mean Time To Recovery)
 
-Average time to restore service after an incident. Key SRE metric. Copilot-assisted troubleshooting
+Average time to restore service after an incident. Key SRE metric. Jules-assisted troubleshooting
 reduces MTTR by 73-85% (see Time Savings Evidence).
 
 ---
@@ -212,7 +212,7 @@ Required for supply chain security. S06 SBOM Generator scenario demonstrates SBO
 Microsoft partner organization that implements Azure solutions for customers. Primary audience
 for Agentic InfraOps methodology.
 
-### Skill (Copilot)
+### Skill (Jules)
 
 A reusable knowledge module stored in `.github/skills/` that agents can invoke. Unlike agents,
 skills don't have their own chat persona — they provide domain knowledge that agents use.
@@ -311,7 +311,7 @@ Each step produces artifacts in `agent-output/`.
 | Term    | Full Name                                    | Category       |
 | ------- | -------------------------------------------- | -------------- |
 | ADR     | Architecture Decision Record                 | Documentation  |
-| Agent   | Copilot Custom Agent                         | AI             |
+| Agent   | Jules Custom Agent                         | AI             |
 | AVM     | Azure Verified Modules                       | IaC            |
 | AVM-TF  | Azure Verified Modules for Terraform         | IaC            |
 | HCL     | HashiCorp Configuration Language             | IaC            |
@@ -322,7 +322,7 @@ Each step produces artifacts in `agent-output/`.
 | NSG     | Network Security Group                       | Networking     |
 | PCI-DSS | Payment Card Industry Data Security Standard | Compliance     |
 | SBOM    | Software Bill of Materials                   | Security       |
-| Skill   | Copilot Skill Module                         | AI             |
+| Skill   | Jules Skill Module                         | AI             |
 | TFLint  | Terraform Linter                             | IaC            |
 | UAT     | User Acceptance Testing                      | QA             |
 | WAF     | Well-Architected Framework                   | Architecture   |

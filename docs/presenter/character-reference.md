@@ -65,7 +65,7 @@ ambitious timeline. Watch how the 7-step workflow becomes her secret weapon."
 - **Pain Point**: Subject matter experts too busy for interviews
 - **Success Metric**: Complete migration docs from infrastructure code alone
 
-**Demo Hook**: "Priya's deadline is impossible. Or is it? Watch how Copilot turns
+**Demo Hook**: "Priya's deadline is impossible. Or is it? Watch how Jules turns
 infrastructure code into comprehensive documentation in hours, not weeks."
 
 ---
@@ -96,7 +96,7 @@ His mission: prove the system actually delivers what stakeholders need."
 - **Success Metric**: MTTR reduced from hours to minutes
 
 **Demo Hook**: "Maya's phone just buzzed. PagerDuty. Production incident.
-Watch how Copilot becomes her diagnostic partner at 2 AM."
+Watch how Jules becomes her diagnostic partner at 2 AM."
 
 ---
 
@@ -126,7 +126,7 @@ An enterprise customer needs a Software Bill of Materials—yesterday."
 - **Success Metric**: Python-generated diagrams in < 20 minutes
 
 **Demo Hook**: "David's presentation is in 2 hours. His diagrams are on another computer.
-Watch how Python and Copilot save his design review."
+Watch how Python and Jules save his design review."
 
 ---
 
@@ -148,7 +148,7 @@ can work on monitoring while Alex handles the deployment pipeline."
 ### Kai Nakamura (S09 - Terraform Dual-Track)
 
 > _"We have 200+ Terraform modules across 40 Azure subscriptions.
-> The team wants Copilot-assisted infrastructure, but they won't give up HCL.
+> The team wants Jules-assisted infrastructure, but they won't give up HCL.
 > Show me it works with Terraform — not just Bicep."_
 
 - **Background**: Platform Engineer, multi-cloud Terraform estate at an SI partner
@@ -195,7 +195,7 @@ Some characters can reference each other for continuity:
 
 ## 📊 Time Savings by Character
 
-| Character       | Traditional | With Copilot | Savings |
+| Character       | Traditional | With Jules | Savings |
 | --------------- | ----------- | ------------ | ------- |
 | Elena Rodriguez | 4-6 hours   | 30 min       | 87%     |
 | Jennifer Chen   | 18 hours    | 45 min       | 96%     |

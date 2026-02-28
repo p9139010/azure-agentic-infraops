@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Parse VS Code Copilot Chat debug logs into structured JSON for context analysis."""
+"""Parse VS Code Jules Chat debug logs into structured JSON for context analysis."""
 
 from __future__ import annotations
 
@@ -197,9 +197,9 @@ def summarize_session(
 
 
 def discover_log_files(log_dir: Path) -> list[tuple[Path, str]]:
-    """Find all Copilot Chat log files under the VS Code log directory."""
+    """Find all Jules Chat log files under the VS Code log directory."""
     results = []
-    pattern = "**/GitHub.copilot-chat/GitHub Copilot Chat.log"
+    pattern = "**/GitHub.jules-chat/Jules Chat.log"
     for log_path in sorted(log_dir.glob(pattern)):
         session_dir = log_path.parent.parent.parent.name
         results.append((log_path, session_dir))
@@ -208,7 +208,7 @@ def discover_log_files(log_dir: Path) -> list[tuple[Path, str]]:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Parse Copilot Chat debug logs for context optimization analysis"
+        description="Parse Jules Chat debug logs for context optimization analysis"
     )
     parser.add_argument(
         "--log-dir",
@@ -237,7 +237,7 @@ def main() -> None:
 
     log_files = discover_log_files(args.log_dir)
     if not log_files:
-        print(f"No Copilot Chat logs found under {args.log_dir}", file=sys.stderr)
+        print(f"No Jules Chat logs found under {args.log_dir}", file=sys.stderr)
         sys.exit(1)
 
     if args.latest > 0:

@@ -33,8 +33,8 @@
   - [ ] Sufficient quota in `swedencentral` region
 
 - [ ] **Test VS Code setup**
-  - [ ] GitHub Copilot extension active
-  - [ ] Copilot Chat responding
+  - [ ] Jules extension active
+  - [ ] Jules Chat responding
   - [ ] Custom agents visible (Ctrl+Shift+A)
   - [ ] Bicep extension installed and working
 
@@ -94,13 +94,13 @@
 
 - [ ] **VS Code clean state**
   - [ ] Close unnecessary files/tabs
-  - [ ] Reset Copilot Chat history
+  - [ ] Reset Jules Chat history
   - [ ] Set font size for visibility (Ctrl+= to zoom)
 
 - [ ] **Test connectivity**
   - [ ] Internet stable
   - [ ] Azure portal accessible
-  - [ ] GitHub Copilot responding
+  - [ ] Jules responding
 
 ### Screen Setup
 
@@ -146,7 +146,7 @@
   - [ ] Why this matters to them
 
 - [ ] **Quick poll** (if virtual)
-  - [ ] "How many have used Copilot before?"
+  - [ ] "How many have used Jules before?"
   - [ ] "Who's worked with Bicep?"
 
 ### Core Delivery
@@ -157,7 +157,7 @@
   - [ ] Questions piling up?
 
 - [ ] **Interactive elements**
-  - [ ] Ask prediction questions before Copilot responses
+  - [ ] Ask prediction questions before Jules responses
   - [ ] "What do you think happens next?"
   - [ ] "How would you approach this?"
 
@@ -166,7 +166,7 @@
   - [ ] Park tangential topics professionally
 
 - [ ] **Handle errors gracefully**
-  - [ ] Copilot gives different response? Explore it!
+  - [ ] Jules gives different response? Explore it!
   - [ ] Deployment fails? Debug live - it's teaching!
   - [ ] Network issues? Switch to backup materials
 
@@ -241,10 +241,10 @@
 
 ## 🚨 Emergency Procedures
 
-### Copilot Not Responding
+### Jules Not Responding
 
-1. Check Copilot status: <https://www.githubstatus.com>
-2. Try: Sign out and back in to Copilot
+1. Check Jules status: <https://www.githubstatus.com>
+2. Try: Sign out and back in to Jules
 3. Fallback: Use pre-recorded demo clips
 4. Continue with explanation of what WOULD happen
 
@@ -286,7 +286,7 @@
 
 | Action             | Shortcut     |
 | ------------------ | ------------ |
-| Open Copilot Chat  | Ctrl+Shift+I |
+| Open Jules Chat  | Ctrl+Shift+I |
 | Select Agent       | Ctrl+Shift+A |
 | Accept suggestion  | Tab          |
 | Dismiss suggestion | Esc          |

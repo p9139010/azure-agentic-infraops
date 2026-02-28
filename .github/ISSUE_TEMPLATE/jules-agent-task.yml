@@ -1,18 +1,18 @@
-name: Copilot Agent Task
-description: Create a well-structured task for GitHub Copilot Coding Agent to implement
-title: "[Copilot Task]: "
-labels: ["copilot-agent", "infrastructure"]
+name: Jules Agent Task
+description: Create a well-structured task for Jules Coding Agent to implement
+title: "[Jules Task]: "
+labels: ["jules-agent", "infrastructure"]
 assignees: []
 body:
   - type: markdown
     attributes:
       value: |
-        ## 🤖 Copilot Coding Agent Task
+        ## 🤖 Jules Coding Agent Task
         
-        Use this template to create tasks that GitHub Copilot Coding Agent can implement autonomously.
+        Use this template to create tasks that Jules Coding Agent can implement autonomously.
         The more detail you provide, the better the results!
         
-        **After submitting:** Assign this issue to `Copilot` to start autonomous implementation.
+        **After submitting:** Assign this issue to `Jules` to start autonomous implementation.
 
   - type: textarea
     id: context
@@ -118,7 +118,7 @@ body:
     id: checklist
     attributes:
       label: Pre-submission Checklist
-      description: Verify your issue is ready for Copilot
+      description: Verify your issue is ready for Jules
       options:
         - label: I've specified the exact file paths involved
           required: true

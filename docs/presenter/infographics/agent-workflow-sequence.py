@@ -4,7 +4,7 @@ Agent Workflow Sequence Diagram
 Generates a landscape infographic-style sequence diagram showing the InfraOps
 Conductor workflow with all 5 approval gates.
 
-Based on: ShepAlderson/copilot-orchestra workflow pattern
+Based on: ShepAlderson/jules-orchestra workflow pattern
 """
 
 import matplotlib.pyplot as plt
