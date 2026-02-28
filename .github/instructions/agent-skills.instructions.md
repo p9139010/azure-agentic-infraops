@@ -1,5 +1,5 @@
 ---
-description: "Guidelines for creating high-quality Agent Skills for GitHub Copilot"
+description: "Guidelines for creating high-quality Agent Skills for Jules"
 applyTo: "**/.github/skills/**/SKILL.md, **/.claude/skills/**/SKILL.md"
 ---
 
@@ -24,7 +24,7 @@ license: Complete terms in LICENSE.txt
 | `license`     | No       | Reference to `LICENSE.txt` or SPDX identifier                             |
 
 > **CRITICAL**: The `description` is the PRIMARY mechanism for automatic skill discovery.
-> Copilot reads ONLY `name` + `description` to decide whether to load a skill.
+> Jules reads ONLY `name` + `description` to decide whether to load a skill.
 > A vague description means the skill never activates.
 
 ## Body Sections
@@ -59,7 +59,7 @@ If the file is used as-is in output → `assets/`.
 | --------------- | ----------------------------- | --------------------------------- |
 | 1. Discovery    | `name` and `description` only | Always (lightweight metadata)     |
 | 2. Instructions | Full `SKILL.md` body          | When request matches description  |
-| 3. Resources    | Scripts, examples, docs       | Only when Copilot references them |
+| 3. Resources    | Scripts, examples, docs       | Only when Jules references them |
 
 ## Writing Rules
 

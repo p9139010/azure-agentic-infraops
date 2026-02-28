@@ -1,12 +1,12 @@
 ---
 name: context-optimizer
-description: "Analyzes Copilot Chat debug logs, agent definitions, skills, and instruction files to audit context window utilization. Provides log parsing, turn-cost profiling, redundancy detection, hand-off gap analysis, and optimization recommendations. Use when optimizing agent context efficiency, identifying where to add subagent hand-offs, or reducing token waste across agent systems."
+description: "Analyzes Jules Chat debug logs, agent definitions, skills, and instruction files to audit context window utilization. Provides log parsing, turn-cost profiling, redundancy detection, hand-off gap analysis, and optimization recommendations. Use when optimizing agent context efficiency, identifying where to add subagent hand-offs, or reducing token waste across agent systems."
 compatibility: Requires Python 3.10+ for log parser script
 ---
 
 # Context Window Optimization Skill
 
-Structured methodology for auditing how GitHub Copilot agents consume their
+Structured methodology for auditing how Jules agents consume their
 context window. Identifies waste, recommends hand-off points, and produces
 prioritized optimization reports.
 
@@ -27,7 +27,7 @@ prioritized optimization reports.
 
 | Capability            | Description                                                  |
 | --------------------- | ------------------------------------------------------------ |
-| Log Parsing           | Extract structured data from Copilot Chat debug logs         |
+| Log Parsing           | Extract structured data from Jules Chat debug logs         |
 | Turn-Cost Profiling   | Estimate token spend per turn from timing and model metadata |
 | Redundancy Detection  | Find duplicate file reads, overlapping instructions          |
 | Hand-Off Gap Analysis | Identify agents that should delegate to subagents            |
@@ -39,20 +39,20 @@ prioritized optimization reports.
 ## Prerequisites
 
 - Python 3.10+ (for log parser script)
-- Access to VS Code Copilot Chat debug logs
+- Access to VS Code Jules Chat debug logs
 - Agent definitions in `.github/agents/*.agent.md` (or equivalent)
 
 ### Enabling Debug Logs
 
-Copilot Chat writes debug logs automatically to the VS Code log directory.
+Jules Chat writes debug logs automatically to the VS Code log directory.
 To find the latest logs:
 
 ```bash
-find ~/.vscode-server/data/logs/ -name "GitHub Copilot Chat.log" -newer /tmp/marker 2>/dev/null \
+find ~/.vscode-server/data/logs/ -name "Jules Chat.log" -newer /tmp/marker 2>/dev/null \
   | sort | tail -5
 ```
 
-For richer output, set `github.copilot.advanced.debug.overrideLogLevels`
+For richer output, set `github.jules.advanced.debug.overrideLogLevels`
 in VS Code settings to capture verbose tool-call data.
 
 ---
@@ -64,7 +64,7 @@ in VS Code settings to capture verbose tool-call data.
 The primary signal. Each completed LLM request produces a line like:
 
 ```text
-2026-02-27 08:03:29.492 [info] ccreq:c5f11ccd.copilotmd | success | claude-opus-4.6 -> claude-opus-4-6 | 6353ms | [panel/editAgent]
+2026-02-27 08:03:29.492 [info] ccreq:c5f11ccd.julesmd | success | claude-opus-4.6 -> claude-opus-4-6 | 6353ms | [panel/editAgent]
 ```
 
 Fields:
@@ -73,7 +73,7 @@ Fields:
 | -------- | ------------ | ------------------------------------ | --------------------------- |
 | 1        | Timestamp    | `2026-02-27 08:03:29.492`            | When the response completed |
 | 2        | Level        | `[info]`                             | Log level                   |
-| 3        | Request ID   | `ccreq:c5f11ccd.copilotmd`           | Unique request identifier   |
+| 3        | Request ID   | `ccreq:c5f11ccd.julesmd`           | Unique request identifier   |
 | 4        | Status       | `success`                            | success / error / cancelled |
 | 5        | Model        | `claude-opus-4.6 -> claude-opus-4-6` | Requested -> actual model   |
 | 6        | Latency      | `6353ms`                             | Total response time         |
@@ -86,7 +86,7 @@ Fields:
 | `[panel/editAgent]`             | Main agent turn (user prompt or tool-call continuation) |
 | `[title]`                       | Auto-generated conversation title                       |
 | `[progressMessages]`            | Status/progress indicator generation                    |
-| `[copilotLanguageModelWrapper]` | Subagent or extension LLM call                          |
+| `[julesLanguageModelWrapper]` | Subagent or extension LLM call                          |
 
 ### Latency Heuristics
 
@@ -208,7 +208,7 @@ specific file types.
 **Symptom**: Agent reads entire SKILL.md (400 lines) when only 1 section is needed.
 
 **Fix**: Move detailed content to `references/` subdirectory. SKILL.md stays
-< 200 lines with pointers. Copilot loads Level 3 resources only when referenced.
+< 200 lines with pointers. Jules loads Level 3 resources only when referenced.
 
 ### Pattern 4: Prompt Deduplication
 

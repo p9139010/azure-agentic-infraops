@@ -1,5 +1,5 @@
 ---
-description: "Standards for Copilot custom agent definition files"
+description: "Standards for Jules custom agent definition files"
 applyTo: "**/*.agent.md"
 ---
 

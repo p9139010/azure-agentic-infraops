@@ -1,7 +1,7 @@
 ---
 name: azure-adr
 description: Creates Azure Architecture Decision Records (ADRs) with WAF mapping, alternatives, consequences, and implementation guidance; use for architecture decision documentation requests.
-compatibility: Works with Claude Code, GitHub Copilot, VS Code, and any Agent Skills compatible tool; no external dependencies required.
+compatibility: Works with Claude Code, Jules, VS Code, and any Agent Skills compatible tool; no external dependencies required.
 license: MIT
 metadata:
   author: jonathan-vella

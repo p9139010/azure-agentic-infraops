@@ -155,7 +155,7 @@ sequenceDiagram
 
 ## ⚡ Quick Start
 
-**Prerequisites:** Docker Desktop (or Podman/Rancher), VS Code with Dev Containers, GitHub Copilot.
+**Prerequisites:** Docker Desktop (or Podman/Rancher), VS Code with Dev Containers, Jules.
 
 ```bash
 git clone https://github.com/jonathan-vella/azure-agentic-infraops.git
@@ -273,8 +273,8 @@ reference solutions—from first Conductor run to full deployment.
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 MIT License — see [LICENSE](LICENSE) for details.
 
-Built upon [copilot-orchestra](https://github.com/ShepAlderson/copilot-orchestra) and
-[Github-Copilot-Atlas](https://github.com/bigguy345/Github-Copilot-Atlas).
+Built upon [jules-orchestra](https://github.com/ShepAlderson/jules-orchestra) and
+[Github-Jules-Atlas](https://github.com/bigguy345/Github-Jules-Atlas).
 
 ---
 

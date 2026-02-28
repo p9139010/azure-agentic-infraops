@@ -2,7 +2,7 @@
 name: docs-writer
 description: Maintains repository documentation accuracy and freshness; use for doc updates, agent or skill changes, staleness checks, changelog entries, and repo explanation requests.
 license: MIT
-compatibility: Works with GitHub Copilot, VS Code, and any Agent Skills compatible tool; no external dependencies required.
+compatibility: Works with Jules, VS Code, and any Agent Skills compatible tool; no external dependencies required.
 metadata:
   author: jonathan-vella
   version: "1.0"

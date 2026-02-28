@@ -116,7 +116,7 @@
     "**/node_modules/**",
 
     // Temporary working files (gitignored)
-    "Copilot-Processing.md",
+    "Jules-Processing.md",
     "tmp/**",
 
     // Python virtual environments

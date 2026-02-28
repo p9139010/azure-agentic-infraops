@@ -125,7 +125,7 @@ async function checkProhibitedRefs() {
   ];
 
   const scanPaths = [join(ROOT, "docs"), join(ROOT, ".github", "instructions")];
-  const singleFiles = [join(ROOT, ".github", "copilot-instructions.md")];
+  const singleFiles = [join(ROOT, ".github", "jules-instructions.md")];
 
   const mdFiles = [];
   for (const dir of scanPaths) {

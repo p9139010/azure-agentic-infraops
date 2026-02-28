@@ -11,9 +11,9 @@ tools:
   - github/add_reply_to_pull_request_comment
   - github/create_branch
   - github/create_pull_request
-  - github/create_pull_request_with_copilot
+  - github/create_pull_request_with_jules
   - github/get_commit
-  - github/get_copilot_job_status
+  - github/get_jules_job_status
   - github/get_file_contents
   - github/get_label
   - github/get_latest_release
@@ -28,7 +28,7 @@ tools:
   - github/pull_request_read
   - github/pull_request_review_write
   - github/push_files
-  - github/request_copilot_review
+  - github/request_jules_review
   - github/search_code
   - github/search_pull_requests
   - github/sub_issue_write

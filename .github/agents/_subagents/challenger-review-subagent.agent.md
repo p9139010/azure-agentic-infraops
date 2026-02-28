@@ -1,7 +1,7 @@
 ---
 name: challenger-review-subagent
 description: "Adversarial review subagent that challenges Azure infrastructure artifacts. Finds untested assumptions, governance gaps, WAF blind spots, and architectural weaknesses. Returns structured JSON findings to the parent agent. Supports 3-pass rotating-lens reviews for critical steps."
-model: "GPT-5.3-Codex (copilot)"
+model: "gemini-2.5-pro"
 user-invokable: false
 agents: []
 tools: [read, search, web, vscode/askQuestions, "azure-mcp/*"]

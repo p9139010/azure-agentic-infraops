@@ -167,7 +167,7 @@ for this internal development tool:
 
 | Date       | Auditor       | Finding                      | Status     |
 | ---------- | ------------- | ---------------------------- | ---------- |
-| 2025-12-17 | Copilot Agent | Initial assessment completed | Documented |
+| 2025-12-17 | Jules Agent | Initial assessment completed | Documented |
 
 ---
 

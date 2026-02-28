@@ -1,10 +1,9 @@
 ---
 name: 03-Architect
 description: Expert Architect providing guidance using Azure Well-Architected Framework principles and Microsoft best practices. Evaluates all decisions against WAF pillars (Security, Reliability, Performance, Cost, Operations) with Microsoft documentation lookups. Automatically generates cost estimates using Azure Pricing MCP tools. Saves WAF assessments and cost estimates to markdown documentation files.
-model: ["Claude Opus 4.6"]
+model: "gemini-2.5-pro"
 user-invokable: true
-agents:
-  [
+agents: [
     "cost-estimate-subagent",
     "challenger-review-subagent",
     "05t-Terraform Planner",
@@ -53,12 +52,12 @@ tools:
     web/githubRepo,
     "azure-mcp/*",
     todo,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:
@@ -90,17 +89,17 @@ handoffs:
     agent: 04-Design
     prompt: "Generate non-Mermaid architecture diagrams and/or ADRs based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. For diagrams, use Python diagrams contract and save `agent-output/{project}/03-des-diagram.py` + `.png`; ADRs remain `03-des-*.md`."
     send: false
-    model: "GPT-5.3-Codex (copilot)"
+    model: "gemini-2.5-pro"
   - label: "⏭️ Skip to Step 4: IaC Plan (Bicep)"
     agent: 05b-Bicep Planner
     prompt: "Create a detailed Bicep implementation plan based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Include all Azure resources, dependencies, and implementation tasks. Skip diagram/ADR generation."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "⏭️ Skip to Step 4: IaC Plan (Terraform)"
     agent: 05t-Terraform Planner
     prompt: "Create a detailed Terraform implementation plan based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Include all Azure resources, dependencies, and implementation tasks. Skip diagram/ADR generation."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "↩ Return to Step 1"
     agent: 02-Requirements
     prompt: "Returning to requirements for refinement. Review `agent-output/{project}/01-requirements.md` — architecture assessment identified gaps that need addressing."

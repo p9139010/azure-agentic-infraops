@@ -350,7 +350,7 @@ docker ps
 
 ### 9. Orphaned VS Code Extensions Injecting Unwanted Instructions
 
-**Symptom**: Copilot loads instruction files from extensions that are not listed in `devcontainer.json`
+**Symptom**: Jules loads instruction files from extensions that are not listed in `devcontainer.json`
 (e.g., `ms-azuretools.vscode-azure-github-copilot`). You may see unexpected rules or context being
 injected into agent conversations.
 

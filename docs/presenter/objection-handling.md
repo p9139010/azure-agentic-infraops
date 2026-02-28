@@ -2,7 +2,7 @@
 
 > **[Version](../../VERSION.md)** | [Back to Presenter Resources](README.md)
 
-This guide provides evidence-based responses to common concerns about GitHub Copilot for IT Professionals. Each
+This guide provides evidence-based responses to common concerns about Jules for IT Professionals. Each
 objection includes the underlying concern, a recommended response, and supporting evidence.
 
 ## 🎯 Response Framework
@@ -18,19 +18,19 @@ When handling objections, follow this structure:
 
 ## 💰 Cost & ROI Objections
 
-### "GitHub Copilot is too expensive"
+### "Jules is too expensive"
 
 **Underlying Concern**: Budget constraints, unclear ROI
 
 **Response**:
 
-> "That's a fair concern—let's look at the math. At $19/user/month for Copilot Business, one engineer saving just
+> "That's a fair concern—let's look at the math. At $19/user/month for Jules Business, one engineer saving just
 > 2 hours per week pays for the subscription. Our scenarios show 85-95% time savings on infrastructure tasks,
 > which typically translates to 5-10+ hours saved per week for active IaC developers."
 
 **Evidence**:
 
-- Copilot Business: $19/user/month = ~$228/year
+- Jules Business: $19/user/month = ~$228/year
 - Engineer hourly cost (loaded): $75-150/hour
 - Break-even: 2-3 hours saved per month
 - Typical savings: 20-40 hours/month for active users
@@ -43,7 +43,7 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "I understand budget scrutiny for new tools. But consider: Copilot isn't a separate AI initiative—it's
+> "I understand budget scrutiny for new tools. But consider: Jules isn't a separate AI initiative—it's
 > infrastructure investment. It reduces time-to-delivery, decreases misconfigurations, and accelerates
 > onboarding. Most organizations see payback within the first month of active use."
 
@@ -63,15 +63,15 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "That's an important consideration. GitHub Copilot Business and Enterprise do NOT use your code to train
-> the model—your code stays private. Additionally, Copilot for Business includes IP indemnification and
+> "That's an important consideration. Jules Business and Enterprise do NOT use your code to train
+> the model—your code stays private. Additionally, Jules for Business includes IP indemnification and
 > supports proxy configurations for enterprise network requirements."
 
 **Evidence**:
 
-- [GitHub Copilot Privacy Statement](https://docs.github.com/en/copilot/overview-of-github-copilot/about-github-copilot-individual#privacy)
+- [Jules Privacy Statement](https://docs.github.com/en/copilot/overview-of-github-copilot/about-github-copilot-individual#privacy)
 - Code suggestions are generated in real-time, not stored
-- Copilot Business: No code used for model training
+- Jules Business: No code used for model training
 - Enterprise: Additional controls including policy management
 
 ### "What about compliance (HIPAA, SOC2, etc.)?"
@@ -80,8 +80,8 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "GitHub Copilot operates within GitHub's compliance framework. GitHub Enterprise meets SOC 2 Type II, and
-> Copilot for Business is covered under GitHub's BAA for HIPAA. For highly regulated environments, Copilot
+> "Jules operates within GitHub's compliance framework. GitHub Enterprise meets SOC 2 Type II, and
+> Jules for Business is covered under GitHub's BAA for HIPAA. For highly regulated environments, Jules
 > Enterprise provides additional audit logs and policy controls."
 
 **Evidence**:
@@ -97,13 +97,13 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "Valid concern—that's why we treat Copilot suggestions like code reviews, not blind acceptance. Importantly,
-> Copilot is trained on best practices and often suggests MORE secure defaults than copy-paste from Stack Overflow.
+> "Valid concern—that's why we treat Jules suggestions like code reviews, not blind acceptance. Importantly,
+> Jules is trained on best practices and often suggests MORE secure defaults than copy-paste from Stack Overflow.
 > Our scenarios include security scanning (Checkov) in the validation workflow."
 
 **Evidence**:
 
-- Copilot suggests TLS 1.2+, HTTPS-only by default
+- Jules suggests TLS 1.2+, HTTPS-only by default
 - NSG deny-all rules at low priority (secure by default)
 - Private endpoints suggested for sensitive services
 - Validation workflow catches issues before deployment
@@ -119,7 +119,7 @@ When handling objections, follow this structure:
 **Response**:
 
 > "I hear that concern, and it's understandable. But consider: infrastructure teams aren't struggling because
-> they have too few tasks—they're overwhelmed with repetitive work. Copilot handles the boilerplate so engineers
+> they have too few tasks—they're overwhelmed with repetitive work. Jules handles the boilerplate so engineers
 > can focus on architecture, security strategy, and innovation. It's an efficiency multiplier, not a replacement."
 
 **Evidence**:
@@ -135,8 +135,8 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "Absolutely agree—fundamentals matter. That's why we position Copilot as a learning accelerator, not a
-> shortcut. When Copilot suggests a naming convention or security pattern, engineers see best practices in
+> "Absolutely agree—fundamentals matter. That's why we position Jules as a learning accelerator, not a
+> shortcut. When Jules suggests a naming convention or security pattern, engineers see best practices in
 > context. It's like pair programming with an expert who explains their decisions."
 
 **Evidence**:
@@ -156,13 +156,13 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "Copilot adapts to your context—it reads your existing files, naming conventions, and patterns. For
+> "Jules adapts to your context—it reads your existing files, naming conventions, and patterns. For
 > specialized scenarios, you can provide context through comments, custom instructions, and agent configurations.
-> The repository includes examples of customizing Copilot for specific enterprise patterns."
+> The repository includes examples of customizing Jules for specific enterprise patterns."
 
 **Evidence**:
 
-- `.github/copilot-instructions.md` - Repository-level customization
+- `.github/jules-instructions.md` - Repository-level customization
 - Custom agents (`.github/agents/`) for workflow-specific guidance
 - Chat modes for different contexts (debugging, infrastructure, etc.)
 - Works with existing VS Code extensions and tools
@@ -173,7 +173,7 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "You're right—Copilot isn't perfect, and we don't present it that way. The value is in acceleration, not
+> "You're right—Jules isn't perfect, and we don't present it that way. The value is in acceleration, not
 > automation. Even when suggestions need adjustment, you're starting from a structured template instead of
 > a blank file. The edit cycle is faster than writing from scratch."
 
@@ -190,13 +190,13 @@ When handling objections, follow this structure:
 
 **Response**:
 
-> "That's great—existing templates are valuable! Copilot complements them. It can reference your existing
+> "That's great—existing templates are valuable! Jules complements them. It can reference your existing
 > modules in suggestions, help adapt templates for new requirements, and generate documentation for existing
 > infrastructure. It enhances your investment, not replaces it."
 
 **Evidence**:
 
-- Copilot suggests Azure Verified Modules (AVM) when available
+- Jules suggests Azure Verified Modules (AVM) when available
 - Reads existing files to maintain consistency
 - Helps document undocumented infrastructure
 - Accelerates template customization for new projects
@@ -222,19 +222,19 @@ When handling objections, follow this structure:
 - Share time savings metrics to build interest
 - Gradual adoption: one team, one scenario at a time
 
-### "We tried Copilot before and it didn't help"
+### "We tried Jules before and it didn't help"
 
 **Underlying Concern**: Past negative experience
 
 **Response**:
 
-> "Can you tell me more about that experience? Often, early Copilot trials struggled because of limited
+> "Can you tell me more about that experience? Often, early Jules trials struggled because of limited
 > context or unclear prompts. The current version is significantly better at infrastructure tasks, and our
 > agent workflow provides structured guidance. Would you be open to seeing the difference?"
 
 **Evidence**:
 
-- Copilot has improved dramatically (GPT-4 base vs. earlier models)
+- Jules has improved dramatically (GPT-4 base vs. earlier models)
 - Custom agents provide domain-specific guidance
 - Repository-level instructions improve context
 - Structured prompts yield better results than ad-hoc usage
@@ -249,7 +249,7 @@ When handling objections, follow this structure:
 | Security concerns | "Your code isn't used for training, and we validate all output"                  |
 | Replace jobs      | "It's an efficiency multiplier—handles boilerplate so you focus on architecture" |
 | Not accurate      | "Even imperfect suggestions beat starting from scratch"                          |
-| Have templates    | "Copilot enhances your existing templates, not replaces them"                    |
+| Have templates    | "Jules enhances your existing templates, not replaces them"                    |
 | Team resistant    | "Start with curious volunteers, let success spread organically"                  |
 | Tried before      | "Current version with agents is dramatically better—let me show you"             |
 
@@ -259,4 +259,4 @@ When handling objections, follow this structure:
 
 - [ROI Calculator](roi-calculator.md) - Build a custom business case
 - [Time Savings Evidence](time-savings-evidence.md) - Methodology and data
-- [GitHub Copilot Trust Center](https://resources.github.com/copilot-trust-center/) - Security documentation
+- [Jules Trust Center](https://resources.github.com/copilot-trust-center/) - Security documentation

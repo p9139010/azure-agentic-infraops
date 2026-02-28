@@ -1,8 +1,8 @@
-# GitHub Copilot Pilot Success Checklist
+# Jules Pilot Success Checklist
 
 > **[Version](../../VERSION.md)** | [Back to Presenter Resources](README.md)
 >
-> A structured guide for planning, executing, and evaluating a GitHub Copilot pilot for IT Professionals.
+> A structured guide for planning, executing, and evaluating a Jules pilot for IT Professionals.
 
 ---
 
@@ -10,10 +10,10 @@
 
 ### Prerequisites
 
-- [ ] **Licensing confirmed** - GitHub Copilot Business licenses procured ($19/user/month)
+- [ ] **Licensing confirmed** - Jules Business licenses procured ($19/user/month)
 - [ ] **Pilot team selected** - 3-5 IT Pros with mix of experience levels
 - [ ] **VS Code installed** - Latest version on all pilot machines
-- [ ] **GitHub Copilot extension installed** - Verified working in VS Code
+- [ ] **Jules extension installed** - Verified working in VS Code
 - [ ] **Dev Container ready** (optional) - Pre-configured environment for consistency
 
 ### Baseline Metrics Captured
@@ -44,20 +44,20 @@
 ### Day 1-2: Setup & Orientation
 
 - [ ] **Team kickoff completed** - Explained pilot goals and expectations
-- [ ] **Initial training delivered** - 30-60 min orientation on Copilot basics
+- [ ] **Initial training delivered** - 30-60 min orientation on Jules basics
   - [ ] How to invoke suggestions (Tab to accept)
-  - [ ] Using Copilot Chat for questions
+  - [ ] Using Jules Chat for questions
   - [ ] Writing effective prompts
 - [ ] **First task assigned** - Simple, low-risk infrastructure task
 - [ ] **Support channel established** - Slack/Teams channel for questions
 
 ### Day 3-5: Hands-On Practice
 
-- [ ] **Each pilot member has completed at least 3 tasks with Copilot**
+- [ ] **Each pilot member has completed at least 3 tasks with Jules**
 - [ ] **Time tracking started** - Using spreadsheet or tool to log:
   - Task name
-  - Estimated time (without Copilot)
-  - Actual time (with Copilot)
+  - Estimated time (without Jules)
+  - Actual time (with Jules)
   - Quality notes
 - [ ] **Early feedback collected** - Quick pulse check on experience
 - [ ] **Blockers identified and addressed** - Any setup or workflow issues?
@@ -66,8 +66,8 @@
 
 | Metric                               | Target        | Actual  |
 | ------------------------------------ | ------------- | ------- |
-| Pilot members actively using Copilot | 100%          | \_\_\_% |
-| Tasks completed with Copilot         | 3+ per person | \_\_\_  |
+| Pilot members actively using Jules | 100%          | \_\_\_% |
+| Tasks completed with Jules         | 3+ per person | \_\_\_  |
 | Average time savings observed        | 40%+          | \_\_\_% |
 | Major blockers                       | 0             | \_\_\_  |
 
@@ -79,7 +79,7 @@
 
 - [ ] **Infrastructure deployment** - VNet, subnets, NSGs (S01-style)
 - [ ] **Automation script** - PowerShell for resource management
-- [ ] **Troubleshooting session** - Use Copilot Chat for diagnostics
+- [ ] **Troubleshooting session** - Use Jules Chat for diagnostics
 - [ ] **Documentation generation** - README or runbook creation
 
 ### Observations to Capture
@@ -104,15 +104,15 @@
 
 ### Production-Adjacent Tasks
 
-- [ ] **Real project work** - Apply Copilot to actual planned work
+- [ ] **Real project work** - Apply Jules to actual planned work
 - [ ] **Complex scenarios** - Multi-resource deployments, edge cases
-- [ ] **Team collaboration** - Pair programming with Copilot assistance
+- [ ] **Team collaboration** - Pair programming with Jules assistance
 - [ ] **Documentation sprint** - Catch up on documentation backlog
 
 ### Data Collection
 
 - [ ] **Task log completed** - All tasks with before/after timing
-- [ ] **Quality review conducted** - Code review of Copilot-assisted output
+- [ ] **Quality review conducted** - Code review of Jules-assisted output
 - [ ] **Final survey distributed** - Comprehensive feedback questionnaire
 
 ---

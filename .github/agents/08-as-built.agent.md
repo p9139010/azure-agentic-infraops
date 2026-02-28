@@ -1,7 +1,7 @@
 ---
 name: 08-As-Built
 description: "Generates Step 7 as-built documentation suite after successful deployment. Reads all prior artifacts (Steps 1-6) and deployed resource state to produce comprehensive workload documentation: design document, operations runbook, cost estimate, compliance matrix, backup/DR plan, resource inventory, and documentation index."
-model: ["GPT-5.3-Codex (copilot)"]
+model: "gemini-2.5-pro"
 user-invokable: true
 agents: ["cost-estimate-subagent"]
 tools:
@@ -49,12 +49,12 @@ tools:
     "azure-mcp/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:

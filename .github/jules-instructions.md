@@ -1,11 +1,11 @@
-# Agentic InfraOps - Copilot Instructions
+# Agentic InfraOps - Jules Instructions
 
-> VS Code Copilot-specific orchestration instructions.
+> VS Code Jules-specific orchestration instructions.
 > For general project conventions, build commands, and code style, see the root `AGENTS.md`.
 
 ## Quick Start
 
-1. Enable subagents: `"github.copilot.chat": { "customAgentInSubagent": { "enabled": true } }`
+1. Enable subagents: `"github.jules.chat": { "customAgentInSubagent": { "enabled": true } }`
 2. Open Chat (`Ctrl+Shift+I`) → Select **InfraOps Conductor** → Describe your project
 3. The Conductor guides you through all 7 steps with approval gates
 

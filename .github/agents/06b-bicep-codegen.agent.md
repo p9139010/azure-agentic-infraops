@@ -1,10 +1,9 @@
 ---
 name: 06b-Bicep CodeGen
 description: Expert Azure Bicep Infrastructure as Code specialist that creates near-production-ready Bicep templates following best practices and Azure Verified Modules standards. Validates, tests, and ensures code quality.
-model: ["Claude Opus 4.6", "Claude Sonnet 4.6"]
+model: "gemini-2.5-pro"
 user-invokable: true
-agents:
-  ["bicep-lint-subagent", "bicep-review-subagent", "challenger-review-subagent"]
+agents: ["bicep-lint-subagent", "bicep-review-subagent", "challenger-review-subagent"]
 tools:
   [
     vscode/extensions,
@@ -51,12 +50,12 @@ tools:
     "bicep/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
   ]
 handoffs:
@@ -80,7 +79,7 @@ handoffs:
     agent: 05b-Bicep Planner
     prompt: "Returning to implementation planning for revision. The plan in `agent-output/{project}/04-implementation-plan.md` needs adjustment based on implementation findings."
     send: false
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "↩ Return to Conductor"
     agent: 01-Conductor
     prompt: "Returning from Step 5 (Bicep Code). Templates at `infra/bicep/{project}/` and reference at `agent-output/{project}/05-implementation-reference.md`. Advise on next steps."

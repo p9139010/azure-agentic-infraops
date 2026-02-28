@@ -87,7 +87,7 @@ Follow this protocol for every GitHub task:
 | `mcp_github_merge_pull_request`        | Merge PRs             |
 | `mcp_github_update_pull_request`       | Update PR details     |
 | `mcp_github_pull_request_review_write` | Create/submit reviews |
-| `mcp_github_request_copilot_review`    | Copilot code review   |
+| `mcp_github_request_jules_review`    | Jules code review   |
 | `mcp_github_search_pull_requests`      | Search PRs            |
 | `mcp_github_list_pull_requests`        | List PRs              |
 

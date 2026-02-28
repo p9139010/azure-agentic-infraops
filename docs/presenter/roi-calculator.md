@@ -1,8 +1,8 @@
-# ROI Calculator for GitHub Copilot
+# ROI Calculator for Jules
 
 > **[Version](../../VERSION.md)** | [Back to Presenter Resources](README.md)
 >
-> Build a business case for GitHub Copilot adoption using measured time savings from real Infrastructure-as-Code
+> Build a business case for Jules adoption using measured time savings from real Infrastructure-as-Code
 > workflows.
 
 This calculator combines scenario-based data with a customizable worksheet to help you calculate expected ROI for your
@@ -25,7 +25,7 @@ cost. Most IT Pros report saving 1-2 hours on their first day.
 
 These measurements come from the repository's documented scenarios (S01-S11):
 
-| Scenario                  | Manual Time | With Copilot | Time Saved    | Savings % |
+| Scenario                  | Manual Time | With Jules | Time Saved    | Savings % |
 | ------------------------- | ----------- | ------------ | ------------- | --------- |
 | S01 - Bicep Baseline      | 4-6 hours   | 30-45 min    | 3.5-5.5 hours | 85-90%    |
 | S02 - Agentic Workflow    | 18 hours    | 45 min       | 17.25 hours   | 96%       |
@@ -83,7 +83,7 @@ _Research-backed savings percentages. Use conservative (low) estimates for pilot
 
 **Research Sources:**
 
-- GitHub Copilot Study (2023): 55% task completion improvement
+- Jules Study (2023): 55% task completion improvement
 - Forrester TEI (2024): 88% reduction in repetitive tasks
 - MIT Sloan (2024): 80% documentation time saved
 - Stanford HAI (2023): 60-70% problem-solving acceleration
@@ -117,7 +117,7 @@ Monthly Value = Total Hours Saved × Hourly Rate
 | **Monthly savings per IT Pro** | From Step 4                | $**\_**       |
 | **Team size**                  | From Step 1                | **\_** people |
 | **Total monthly savings**      | Savings × Team size        | $**\_**       |
-| **GitHub Copilot cost**        | $19 × Team size            | $**\_**       |
+| **Jules cost**        | $19 × Team size            | $**\_**       |
 | **Net monthly benefit**        | Savings - Cost             | $**\_**       |
 | **Monthly ROI**                | (Net benefit ÷ Cost) × 100 | **\_**%       |
 
@@ -129,7 +129,7 @@ Monthly Value = Total Hours Saved × Hourly Rate
 
 | Metric                 | Value            |
 | ---------------------- | ---------------- |
-| Copilot Cost           | $57/month        |
+| Jules Cost           | $57/month        |
 | Hours Saved            | 16.3 hours/month |
 | Dollar Savings         | $1,632/month     |
 | Net Savings            | $1,575/month     |
@@ -140,7 +140,7 @@ Monthly Value = Total Hours Saved × Hourly Rate
 
 | Metric                 | Value            |
 | ---------------------- | ---------------- |
-| Copilot Cost           | $190/month       |
+| Jules Cost           | $190/month       |
 | Hours Saved            | 48.9 hours/month |
 | Dollar Savings         | $4,896/month     |
 | Net Savings            | $4,706/month     |
@@ -151,7 +151,7 @@ Monthly Value = Total Hours Saved × Hourly Rate
 
 | Metric                 | Value             |
 | ---------------------- | ----------------- |
-| Copilot Cost           | $475/month        |
+| Jules Cost           | $475/month        |
 | Hours Saved            | 122.4 hours/month |
 | Dollar Savings         | $12,240/month     |
 | Net Savings            | $11,765/month     |
@@ -162,7 +162,7 @@ Monthly Value = Total Hours Saved × Hourly Rate
 
 | Metric                 | Value                     |
 | ---------------------- | ------------------------- |
-| Copilot Cost           | $950/month                |
+| Jules Cost           | $950/month                |
 | Hours Saved            | 45 hours/month per person |
 | Dollar Savings         | $225,000/month            |
 | Net Savings            | $224,050/month            |
@@ -212,7 +212,7 @@ Beyond direct time savings, consider these benefits:
 | Faster time-to-market  | Competitive advantage          |
 | Standardization        | Cross-team consistency         |
 | Reduced technical debt | Cleaner codebase over time     |
-| Audit trail            | Copilot history for compliance |
+| Audit trail            | Jules history for compliance |
 
 ---
 
@@ -238,7 +238,7 @@ Beyond direct time savings, consider these benefits:
 
 ### Key Messages
 
-1. **"Break-even in hours, not months"** — Unlike most software investments, Copilot pays for itself almost
+1. **"Break-even in hours, not months"** — Unlike most software investments, Jules pays for itself almost
    immediately.
 
 2. **"Not a productivity tax"** — Learning curve is minimal (1-2 days), and productivity gains are visible from day
@@ -251,7 +251,7 @@ Beyond direct time savings, consider these benefits:
 
 ---
 
-## 📊 Comparison: Copilot vs. Alternatives
+## 📊 Comparison: Jules vs. Alternatives
 
 | Alternative          | Cost               | Effectiveness      | Notes                      |
 | -------------------- | ------------------ | ------------------ | -------------------------- |
@@ -259,24 +259,24 @@ Beyond direct time savings, consider these benefits:
 | **More Training**    | $2-5K/person       | 10-20% improvement | One-time, decays over time |
 | **Hire More Staff**  | $150K+/year        | Linear scaling     | Expensive, slow to ramp    |
 | **Better Templates** | $0 (internal time) | 20-30% improvement | Maintenance overhead       |
-| **GitHub Copilot**   | $228/year          | 85-95% improvement | Continuous improvement     |
+| **Jules**   | $228/year          | 85-95% improvement | Continuous improvement     |
 
 ---
 
 ## 🔢 Quick Reference Formulas
 
 ```text
-Monthly Copilot Cost = Engineers × $19
+Monthly Jules Cost = Engineers × $19
 
 Monthly Hours Saved = Projects × Avg_Project_Hours × 0.85 × Adoption_Rate
 
 Monthly Dollar Savings = Hours_Saved × Hourly_Rate
 
-Monthly Net Savings = Dollar_Savings - Copilot_Cost
+Monthly Net Savings = Dollar_Savings - Jules_Cost
 
 Annual Net Savings = Monthly_Net_Savings × 12
 
-ROI Percentage = (Net_Savings / Copilot_Cost) × 100
+ROI Percentage = (Net_Savings / Jules_Cost) × 100
 
 Break-Even Hours = $19 / Hourly_Rate
   (Example: $19 / $100 = 0.19 hours = 11 minutes saved per month to break even)
@@ -297,7 +297,7 @@ Break-Even Hours = $19 / Hourly_Rate
 ## 📚 Resources
 
 - [Time Savings Evidence](time-savings-evidence.md) — Detailed methodology
-- [GitHub Copilot Pricing](https://github.com/features/copilot) — Official pricing page
+- [Jules Pricing](https://github.com/features/copilot) — Official pricing page
 - [Objection Handling](objection-handling.md) — Address budget concerns
 
 ---

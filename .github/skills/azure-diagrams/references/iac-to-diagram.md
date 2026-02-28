@@ -66,7 +66,7 @@ After generating, **you MUST view the image** and check for:
 
 ## How It Works
 
-When you have access to your codebase (via GitHub Copilot in your repo, or Claude Code with file access), the AI can:
+When you have access to your codebase (via Jules in your repo, or Claude Code with file access), the AI can:
 
 1. **Read** your IaC files (Bicep, Terraform, ARM, YAML pipelines)
 2. **Parse** the resource definitions and relationships

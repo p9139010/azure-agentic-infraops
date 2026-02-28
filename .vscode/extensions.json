@@ -1,10 +1,10 @@
 {
   "recommendations": [
-    "GitHub.copilot-chat",
+    "GitHub.jules-chat",
     "ms-azuretools.vscode-azure-mcp-server",
     "ms-azuretools.vscode-bicep",
     "DavidAnson.vscode-markdownlint",
-    "ms-vscode.copilot-mermaid-diagram",
+    "ms-vscode.jules-mermaid-diagram",
     "github.vscode-pull-request-github",
     "bierner.markdown-mermaid",
     "bierner.markdown-preview-github-styles",

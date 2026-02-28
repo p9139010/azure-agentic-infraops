@@ -191,7 +191,7 @@ updating when agents or skills change:
 
 ## Skill Discovery & Auto-Invocation
 
-Skills are discovered by VS Code Copilot via **description keyword matching**
+Skills are discovered by VS Code Jules via **description keyword matching**
 in the SKILL.md frontmatter — not through `tools:` arrays in agent definitions.
 
 ### Agent-Referenced Skills

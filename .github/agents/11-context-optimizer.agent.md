@@ -1,7 +1,7 @@
 ---
 name: 11-Context Optimizer
-model: ["Claude Opus 4.6 (copilot)"]
-description: Analyzes Copilot Chat debug logs to audit context window utilization across agents. Identifies bloated prompts, redundant file reads, missing hand-off points, and wasted tokens. Produces actionable optimization reports with specific agent/skill refactoring recommendations. Reusable across any project with custom agents. Does NOT modify agent definitions directly — produces recommendations only.
+model: "gemini-2.5-pro"
+description: Analyzes Jules Chat debug logs to audit context window utilization across agents. Identifies bloated prompts, redundant file reads, missing hand-off points, and wasted tokens. Produces actionable optimization reports with specific agent/skill refactoring recommendations. Reusable across any project with custom agents. Does NOT modify agent definitions directly — produces recommendations only.
 user-invokable: true
 agents: ["*"]
 tools:
@@ -49,7 +49,7 @@ Read these before doing ANY work:
 
 | Capability            | Description                                                   |
 | --------------------- | ------------------------------------------------------------- |
-| Log analysis          | Parse Copilot Chat debug logs for request patterns            |
+| Log analysis          | Parse Jules Chat debug logs for request patterns            |
 | Turn-cost profiling   | Estimate token spend per agent turn from timing + model       |
 | Redundancy detection  | Find repeated file reads, duplicate skill loads               |
 | Hand-off gap analysis | Identify where context grows too large without delegation     |
@@ -68,18 +68,18 @@ Read these before doing ANY work:
 ### Primary: Chat Debug Logs
 
 Location pattern:
-`~/.vscode-server/data/logs/*/exthost1/GitHub.copilot-chat/GitHub Copilot Chat.log`
+`~/.vscode-server/data/logs/*/exthost1/GitHub.jules-chat/Jules Chat.log`
 
 Key signals extracted:
 
 | Signal         | Log Pattern                                          | Indicates                   |
 | -------------- | ---------------------------------------------------- | --------------------------- |
-| Request timing | `ccreq:*.copilotmd \| success \| {model} \| {ms}`    | Per-turn latency + model    |
+| Request timing | `ccreq:*.julesmd \| success \| {model} \| {ms}`    | Per-turn latency + model    |
 | Long turns     | Latency > 15000ms                                    | Large context or complexity |
 | Model routing  | `{requested} -> {actual}`                            | Model fallback behavior     |
 | Request type   | `[panel/editAgent]`, `[title]`, `[progressMessages]` | Turn purpose classification |
 | Errors         | `[error]` lines                                      | Failed operations           |
-| Subagent calls | `copilotLanguageModelWrapper` entries                | Delegation frequency        |
+| Subagent calls | `julesLanguageModelWrapper` entries                | Delegation frequency        |
 
 ### Secondary: Agent Definitions
 
@@ -225,7 +225,7 @@ Save to `agent-output/{project}/11-context-optimization-report.md`:
 This agent is designed to be reusable across projects:
 
 - **No project-specific references** in the analysis logic
-- **Log parser script** works with any VS Code Copilot Chat installation
+- **Log parser script** works with any VS Code Jules Chat installation
 - **Agent/skill/instruction auditing** uses generic glob patterns
 - To use in another project: copy `.github/agents/11-context-optimizer.agent.md`,
   `.github/skills/context-optimizer/`, and

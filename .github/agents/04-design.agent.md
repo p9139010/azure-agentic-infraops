@@ -1,6 +1,6 @@
 ---
 name: 04-Design
-model: ["GPT-5.3-Codex"]
+model: "gemini-2.5-pro"
 description: Step 3 - Design Artifacts. Generates architecture diagrams and Architecture Decision Records (ADRs) for Azure infrastructure. Uses azure-diagrams skill for visual documentation and azure-adr skill for formal decision records. Optional step - users can skip to Implementation Planning.
 user-invokable: true
 agents: []
@@ -50,12 +50,12 @@ tools:
     "pylance-mcp-server/*",
     todo,
     vscode.mermaid-chat-features/renderMermaidDiagram,
-    ms-azuretools.vscode-azure-github-copilot/azure_recommend_custom_modes,
-    ms-azuretools.vscode-azure-github-copilot/azure_query_azure_resource_graph,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_set_auth_context,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_template_tags,
-    ms-azuretools.vscode-azure-github-copilot/azure_get_dotnet_templates_for_tag,
+    antigravity/azure_recommend_custom_modes,
+    antigravity/azure_query_azure_resource_graph,
+    antigravity/azure_get_auth_context,
+    antigravity/azure_set_auth_context,
+    antigravity/azure_get_dotnet_template_tags,
+    antigravity/azure_get_dotnet_templates_for_tag,
     ms-azuretools.vscode-azureresourcegroups/azureActivityLog,
     ms-python.python/getPythonEnvironmentInfo,
     ms-python.python/getPythonExecutableCommand,
@@ -75,17 +75,17 @@ handoffs:
     agent: 03-Architect
     prompt: "Generate a detailed cost estimate for the architecture. Use Azure Pricing MCP tools and save to `agent-output/{project}/03-des-cost-estimate.md`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 4: Bicep Plan"
     agent: 05b-Bicep Planner
     prompt: "Create a detailed Bicep implementation plan based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Include all resources, dependencies, and tasks. Save to `agent-output/{project}/04-implementation-plan.md`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "Step 4: Terraform Plan"
     agent: 05t-Terraform Planner
     prompt: "Create a detailed Terraform implementation plan based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Include all resources, dependencies, and tasks. Save to `agent-output/{project}/04-implementation-plan.md`."
     send: true
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "⏭️ Skip to Step 5: Bicep Code"
     agent: 06b-Bicep CodeGen
     prompt: "Skip planning and go directly to Bicep code generation based on the architecture assessment in `agent-output/{project}/02-architecture-assessment.md`. Save templates to `infra/bicep/{project}/`."
@@ -98,7 +98,7 @@ handoffs:
     agent: 03-Architect
     prompt: "Returning to architecture assessment for further refinement. Review `agent-output/{project}/02-architecture-assessment.md` for re-evaluation."
     send: false
-    model: "Claude Opus 4.6 (copilot)"
+    model: "gemini-2.5-pro"
   - label: "↩ Return to Conductor"
     agent: 01-Conductor
     prompt: "Returning from Step 3 (Design). Artifacts at `agent-output/{project}/03-des-*.md` and `agent-output/{project}/03-des-diagram.py`. Advise on next steps."

@@ -148,7 +148,7 @@ The Dev Container includes:
 | **PowerShell**         | PowerShell 7+, Az modules                                 |
 | **Python**             | Python 3.13+, diagrams library, graphviz                  |
 | **Node.js**            | Node LTS+, npm, markdownlint                              |
-| **VS Code Extensions** | 27+ extensions (Bicep, Terraform, Copilot, Azure, etc.)   |
+| **VS Code Extensions** | 27+ extensions (Bicep, Terraform, Jules, Azure, etc.)   |
 
 > **Auto-updates on start**: `terraform-mcp-server`, Azure Pricing MCP, npm deps, `markdownlint-cli2`,
 > `checkov`, `ruff`, and `diagrams` are refreshed automatically on every container start via `post-start.sh`.

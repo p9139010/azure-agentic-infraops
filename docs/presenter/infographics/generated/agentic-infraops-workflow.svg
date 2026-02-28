@@ -179,7 +179,7 @@
 <g id="node17" class="node">
 <title>note</title>
 <path fill="#ffffff" stroke="transparent" stroke-width="1.2" d="M1271,-240C1271,-240 931,-240 931,-240 925,-240 919,-234 919,-228 919,-228 919,-216 919,-216 919,-210 925,-204 931,-204 931,-204 1271,-204 1271,-204 1277,-204 1283,-210 1283,-216 1283,-216 1283,-228 1283,-228 1283,-234 1277,-240 1271,-240"/>
-<text text-anchor="middle" x="1101" y="-219.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#9ca3af">Inspired by copilot&#45;orchestra and Copilot&#45;Atlas; adapted for Azure InfraOps</text>
+<text text-anchor="middle" x="1101" y="-219.8" font-family="Helvetica,sans-Serif" font-size="9.00" fill="#9ca3af">Inspired by jules&#45;orchestra and Jules&#45;Atlas; adapted for Azure InfraOps</text>
 </g>
 <!-- avm&#45;&gt;note -->
 </g>

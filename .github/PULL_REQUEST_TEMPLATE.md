@@ -27,7 +27,7 @@ Fixes #
 
 - [ ] 7-step workflow: `@requirements` → `architect` → `bicep-plan` → `bicep-code`
 - [ ] Direct implementation (simple change)
-- [ ] Copilot Coding Agent (autonomous)
+- [ ] Jules Coding Agent (autonomous)
 - [ ] Manual implementation
 
 ## Changes Made

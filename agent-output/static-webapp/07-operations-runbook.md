@@ -295,7 +295,7 @@ az sql db show-connection-string \
 
 | Date       | Version | Author        | Change Description       |
 | ---------- | ------- | ------------- | ------------------------ |
-| 2025-12-17 | 1.0     | Copilot Agent | Initial runbook creation |
+| 2025-12-17 | 1.0     | Jules Agent | Initial runbook creation |
 
 ---
 

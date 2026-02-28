@@ -7,7 +7,7 @@
 | Requirement            | How to Get                                                  |
 | ---------------------- | ----------------------------------------------------------- |
 | GitHub account         | [Sign up](https://github.com/signup)                        |
-| GitHub Copilot license | [Get Copilot](https://github.com/features/copilot)          |
+| Jules license | [Get Jules](https://github.com/features/copilot)          |
 | VS Code                | [Download](https://code.visualstudio.com/)                  |
 | Docker Desktop         | [Download](https://www.docker.com/products/docker-desktop/) |
 | Azure subscription     | Optional for learning                                       |
@@ -77,7 +77,7 @@ take precedence for experimental features like subagent invocation.
 
 The Conductor (🎼 Maestro) orchestrates the complete 7-step workflow:
 
-1. Press `Ctrl+Shift+I` to open Copilot Chat
+1. Press `Ctrl+Shift+I` to open Jules Chat
 2. Select **InfraOps Conductor** from the agent dropdown
 3. Describe your project:
 

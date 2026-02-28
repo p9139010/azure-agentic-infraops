@@ -4,7 +4,7 @@
 
 This guide provides ready-to-use prompt examples for every agent and skill in the
 Agentic InfraOps project. It is written for **end users** — those who interact with
-the agents through VS Code Copilot Chat to design, build, and deploy Azure
+the agents through VS Code Jules Chat to design, build, and deploy Azure
 infrastructure.
 
 **Prerequisites**: Complete the [Quickstart](../quickstart.md) first
@@ -67,7 +67,7 @@ infrastructure.
 ### Prompt Files
 
 Reusable `.prompt.md` files in `.github/prompts/` provide one-click access
-to pre-configured agent workflows. In VS Code, type `/` in Copilot Chat
+to pre-configured agent workflows. In VS Code, type `/` in Jules Chat
 to see available prompts.
 
 #### Core Workflow Prompts
@@ -104,7 +104,7 @@ to see available prompts.
 | Interface                    | Best For                                                    |
 | ---------------------------- | ----------------------------------------------------------- |
 | **Inline suggestions** (Tab) | Completing code snippets, variable names, repetitive blocks |
-| **Copilot Chat**             | Questions, generating larger sections, debugging            |
+| **Jules Chat**             | Questions, generating larger sections, debugging            |
 | **Agentic InfraOps Agents**  | Multi-step workflows, end-to-end projects                   |
 
 ### Break Down Complex Tasks
@@ -260,7 +260,7 @@ run all steps end-to-end, or invoke individual agents directly.
 
 ### End-to-End (Conductor)
 
-Select the **InfraOps Conductor** agent in Copilot Chat, then describe your project:
+Select the **InfraOps Conductor** agent in Jules Chat, then describe your project:
 
 ```text
 I need Azure infrastructure for a patient portal web application.
@@ -689,7 +689,7 @@ constraints.
 
 ### Context Priming
 
-Before starting a complex workflow, open relevant files so Copilot has context:
+Before starting a complex workflow, open relevant files so Jules has context:
 
 1. Open the requirements document (`01-requirements.md`)
 2. Open the architecture assessment (`02-architecture-assessment.md`)
@@ -746,8 +746,8 @@ and suggest improvements for WAF alignment.
 
 ## References
 
-- [GitHub Copilot Best Practices](https://docs.github.com/en/copilot/get-started/best-practices)
-- [Prompt Engineering for Copilot Chat](https://docs.github.com/en/copilot/using-github-copilot/copilot-chat/prompt-engineering-for-copilot-chat)
-- [VS Code Copilot Prompt Crafting](https://code.visualstudio.com/docs/copilot/prompt-crafting)
+- [Jules Best Practices](https://docs.github.com/en/copilot/get-started/best-practices)
+- [Prompt Engineering for Jules Chat](https://docs.github.com/en/copilot/using-github-copilot/copilot-chat/prompt-engineering-for-copilot-chat)
+- [VS Code Jules Prompt Crafting](https://code.visualstudio.com/docs/copilot/prompt-crafting)
 - [Agentic InfraOps Quickstart](../quickstart.md)
 - [Agent Workflow Reference](../workflow.md)

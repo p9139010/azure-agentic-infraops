@@ -4,8 +4,8 @@
 .azure/
 local.settings.json
 
-# Copilot session logs
-Copilot-Processing.md
+# Jules session logs
+Jules-Processing.md
 
 # Bicep
 *.bin
@@ -68,7 +68,7 @@ TestResults/
 # Personal notes
 NOTES.md
 TODO.md
-Copilot-Processing.md
+Jules-Processing.md
 scratch/
 
 # Extracted sample apps (use .zip files instead to avoid Dependabot alerts)

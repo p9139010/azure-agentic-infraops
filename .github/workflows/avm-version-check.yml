@@ -94,7 +94,7 @@ jobs:
           echo "### Manual Verification Required" >> version-report.md
           echo "" >> version-report.md
           echo "To check latest AVM versions:" >> version-report.md
-          echo "1. Use \`mcp_bicep_list_avm_metadata\` tool in GitHub Copilot" >> version-report.md
+          echo "1. Use \`mcp_bicep_list_avm_metadata\` tool in Jules" >> version-report.md
           echo "2. Or visit https://aka.ms/avm/index" >> version-report.md
           echo "3. Compare against versions in implementation plans" >> version-report.md
           echo "" >> version-report.md
@@ -137,7 +137,7 @@ jobs:
                 owner: context.repo.owner,
                 repo: context.repo.repo,
                 title: '🔄 AVM Module Version Check - Review Required',
-                body: `## AVM Version Audit\n\nThis automated check identifies Azure Verified Module versions in use.\n\n${report}\n\nModules detected: ${{ steps.extract.outputs.module_count }}\n\n### Action Required\n\n1. Review each module against the latest AVM versions\n2. Update \`04-implementation-plan.md\` files with current versions\n3. Use the **Refresh AVM Versions** handoff in the Bicep Plan agent\n\n### How to Check Latest Versions\n\n\`\`\`\nUse mcp_bicep_list_avm_metadata tool in GitHub Copilot Chat\n\`\`\`\n\nOr visit: https://aka.ms/avm/index`,
+                body: `## AVM Version Audit\n\nThis automated check identifies Azure Verified Module versions in use.\n\n${report}\n\nModules detected: ${{ steps.extract.outputs.module_count }}\n\n### Action Required\n\n1. Review each module against the latest AVM versions\n2. Update \`04-implementation-plan.md\` files with current versions\n3. Use the **Refresh AVM Versions** handoff in the Bicep Plan agent\n\n### How to Check Latest Versions\n\n\`\`\`\nUse mcp_bicep_list_avm_metadata tool in Jules Chat\n\`\`\`\n\nOr visit: https://aka.ms/avm/index`,
                 labels
               });
               console.log('Created new version check issue');

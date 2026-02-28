@@ -1,7 +1,7 @@
 ---
 name: azure-artifacts
 description: Defines canonical artifact templates, H2 structures, and documentation styling rules for agent outputs (Steps 1-7); use for artifact generation, formatting, and template compliance.
-compatibility: Works with Claude Code, GitHub Copilot, VS Code, and any Agent Skills compatible tool.
+compatibility: Works with Claude Code, Jules, VS Code, and any Agent Skills compatible tool.
 license: MIT
 metadata:
   author: jonathan-vella

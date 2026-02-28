@@ -28,7 +28,7 @@ const FORBIDDEN_PATTERNS = [
     message:
       "description uses a YAML block scalar (> or |). " +
       "Use a single-line inline string instead — block scalars cause the " +
-      "Copilot runtime to receive a literal '>' as the description, which " +
+      "Jules runtime to receive a literal '>' as the description, which " +
       "silently disables skill auto-discovery.",
   },
 ];

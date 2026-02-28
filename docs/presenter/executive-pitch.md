@@ -1,4 +1,4 @@
-# GitHub Copilot for IT Pros: Executive Pitch
+# Jules for IT Pros: Executive Pitch
 
 > **[Version](../../VERSION.md)** | [Back to Presenter Resources](README.md)
 >
@@ -16,7 +16,7 @@ Today, there's a hidden bottleneck in every IT organization. Your most experienc
 spend 80% of their time on repetitive tasks: writing templates, searching documentation,
 debugging syntax errors. Only 10% goes to actual architecture decisions.
 
-**GitHub Copilot flips that ratio.**
+**Jules flips that ratio.**
 
 ---
 
@@ -45,9 +45,9 @@ misunderstandings that cost more time than the original task.
 
 ## The Solution (1 minute)
 
-### GitHub Copilot: The Efficiency Multiplier
+### Jules: The Efficiency Multiplier
 
-GitHub Copilot isn't about replacing your IT Pros. It's about **amplifying their expertise**.
+Jules isn't about replacing your IT Pros. It's about **amplifying their expertise**.
 
 **What changes:**
 
@@ -67,7 +67,7 @@ No lost-in-translation errors.
 
 These projects were built by a Cloud Architect with **no development background**:
 
-| Project                        | What It Is                       | Traditional Time | With Copilot |
+| Project                        | What It Is                       | Traditional Time | With Jules |
 | ------------------------------ | -------------------------------- | ---------------- | ------------ |
 | **SAIF**                       | 3-tier security training app     | 3-4 months       | 3 weeks      |
 | **PostgreSQL HA Workshop**     | Production Kubernetes automation | 2-3 months       | 2 weeks      |
@@ -105,7 +105,7 @@ This isn't vendor marketing. This is independent research from leading instituti
 2. **Measure**: Track time savings on specific tasks
 3. **Scale**: Roll out based on proven ROI
 
-**Investment:** GitHub Copilot Business license ($19/user/month)
+**Investment:** Jules Business license ($19/user/month)
 
 **Expected return:** 10-20+ hours saved per IT Pro per week
 
@@ -121,25 +121,25 @@ _The challenges below are drawn from hundreds of conversations with IT professio
 
 > _"I need to deploy a hub-spoke network by Friday. Last time this took two weeks."_
 
-**With Copilot:** Production-ready network infrastructure in 45 minutes.
+**With Jules:** Production-ready network infrastructure in 45 minutes.
 
 ### Marcus Thompson — Cloud Architect
 
 > _"We're preparing for Azure Advanced Specialization audit. I have 200+ compliance controls to verify."_
 
-**With Copilot:** Automated validation scripts catch gaps before auditors do.
+**With Jules:** Automated validation scripts catch gaps before auditors do.
 
 ### Elena Rodriguez — DevOps Lead
 
 > _"Our runbooks are outdated, our architecture diagrams are wrong, and nobody has time to fix them."_
 
-**With Copilot:** Documentation that generates from code. Diagrams that stay in sync.
+**With Jules:** Documentation that generates from code. Diagrams that stay in sync.
 
 ### Maya Patel — Platform Engineer
 
 > _"Production is down. The error message is cryptic. I've been Googling for an hour."_
 
-**With Copilot:** AI-assisted diagnosis in minutes. Root cause identified. Fix deployed.
+**With Jules:** AI-assisted diagnosis in minutes. Root cause identified. Fix deployed.
 
 ---
 
@@ -166,12 +166,12 @@ the quality gate.
 ### "What about security?"
 
 **Security is built in.** The agents are configured with Azure security best practices by default—private endpoints,
-TLS 1.2+, managed identities, Well-Architected Framework guidance. Copilot doesn't access your production systems.
+TLS 1.2+, managed identities, Well-Architected Framework guidance. Jules doesn't access your production systems.
 All code is reviewed by your team before deployment.
 
 ### "How is this different from ChatGPT?"
 
-Copilot is integrated directly into VS Code and understands your codebase context. It's not a chatbot—it's a pair
+Jules is integrated directly into VS Code and understands your codebase context. It's not a chatbot—it's a pair
 programmer that sees your files, understands your patterns, and generates contextually relevant code.
 
 ### "What's the learning curve?"
@@ -181,7 +181,7 @@ The time invested pays back within the first week.
 
 ### "Do we need to change our processes?"
 
-No. Copilot fits into existing workflows. Same tools, same review processes, same deployment pipelines.
+No. Jules fits into existing workflows. Same tools, same review processes, same deployment pipelines.
 Just faster execution.
 
 ---

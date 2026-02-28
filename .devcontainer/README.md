@@ -45,12 +45,12 @@ It includes all required tools, extensions, and configurations to build Azure in
 
 ### VS Code Extensions (24 Pre-installed)
 
-- ✅ **GitHub Copilot** + Copilot Chat + Mermaid Diagrams
+- ✅ **Jules** + Jules Chat + Mermaid Diagrams
 - ✅ **Azure Tools** (Bicep, Resource Groups, Container Apps, Static Web Apps, CLI)
 - ✅ **PowerShell** language support
 - ✅ **Markdown** (Mermaid diagrams, GitHub preview, linting, Prettier formatting)
 - ✅ **Kubernetes & Container** tools (AKS, Container Tools)
-- ✅ **GitHub** (Actions, Pull Requests, Azure Copilot)
+- ✅ **GitHub** (Actions, Pull Requests, Azure Jules)
 
 ## 🚀 Quick Start
 
@@ -184,7 +184,7 @@ installs all tools from scratch including the Go and Terraform features.
 
 - [Workflow Guide](../docs/workflow.md)
 - [Prompt Guide](../docs/prompt-guide/)
-- [Copilot Instructions](../.github/copilot-instructions.md)
+- [Jules Instructions](../.github/jules-instructions.md)
 - [Repository README](../README.md)
 
 ---

@@ -215,7 +215,7 @@ default_azure_pricing = {
 
 default_github = {
     "type": "http",
-    "url": "https://api.githubcopilot.com/mcp/",
+    "url": "https://api.githubjules.com/mcp/",
 }
 
 default_microsoft_learn = {

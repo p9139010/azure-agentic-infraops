@@ -33,7 +33,7 @@ recommendations.
 
 ## Scope & Preconditions
 
-- Analyze the latest Copilot Chat debug log session(s)
+- Analyze the latest Jules Chat debug log session(s)
 - Audit every agent definition in `.github/agents/*.agent.md`
 - Audit every skill in `.github/skills/*/SKILL.md`
 - Audit every instruction file in `.github/instructions/*.instructions.md`
@@ -52,9 +52,9 @@ recommendations.
 
 1. Read `AGENTS.md` for the agent roster and project map
 2. Read `.github/skills/context-optimizer/SKILL.md` for analysis methodology
-3. Locate Copilot Chat debug logs using:
+3. Locate Jules Chat debug logs using:
    ```bash
-   find ~/.vscode-server/data/logs/ -name "GitHub Copilot Chat.log" 2>/dev/null | sort | tail -10
+   find ~/.vscode-server/data/logs/ -name "Jules Chat.log" 2>/dev/null | sort | tail -10
    ```
 4. Run the log parser to extract structured data:
    ```bash
